@@ -1,0 +1,6 @@
+/* Let one Aurora field run uninterrupted behind the entire site. */
+.section { border-bottom: 0; }
+.hero { background: transparent; }
+.hero-overlay { background: radial-gradient(circle at 68% 32%,rgba(255,255,255,.06),transparent 24%), linear-gradient(90deg, rgba(2,3,5,.88), rgba(2,3,5,.22) 58%, rgba(2,3,5,.64)), linear-gradient(0deg, rgba(2,3,5,.96), transparent 50%), linear-gradient(180deg, rgba(2,3,5,.45), transparent 36%); }
+.contact-overlay { background: linear-gradient(90deg, rgba(4,5,6,.72), rgba(4,5,6,.18)), linear-gradient(0deg, rgba(4,5,6,.74), transparent 58%); }
+.about, .capability-section, .experience, .work-page, .work-feed-section { background: transparent; }
